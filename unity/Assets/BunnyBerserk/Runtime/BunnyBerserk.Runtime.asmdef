@@ -1,0 +1,1 @@
+{ "name": "BunnyBerserk.Runtime", "rootNamespace": "BunnyBerserk", "references": ["BunnyBerserk.Core"], "autoReferenced": true }
